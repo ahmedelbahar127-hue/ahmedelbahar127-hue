@@ -1,22 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">ELBA7AR — GitHub Profile</title>
-<desc id="desc">A dark navy and electric blue technology banner with the name ELBA7AR.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
+<title id="title">ELBA7AR — Developer Profile Banner</title>
+<desc id="desc">A dark navy developer banner with electric blue accents, code motifs, and the ELBA7AR name.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset=".55" stop-color="#102b50"/><stop offset="1" stop-color="#071426"/></linearGradient>
-  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
-  <radialGradient id="orb"><stop stop-color="#2563eb" stop-opacity=".45"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020817"/><stop offset=".52" stop-color="#0b1e3b"/><stop offset="1" stop-color="#06142a"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#1478ee" stop-opacity=".42"/><stop offset="1" stop-color="#1478ee" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse"><path d="M54 0H0V54" fill="none" stroke="#60a5fa" stroke-opacity=".09"/></pattern>
 </defs>
-<rect width="1200" height="320" rx="24" fill="url(#bg)"/>
-<circle cx="1010" cy="110" r="260" fill="url(#orb)"/>
-<g stroke="#60a5fa" stroke-opacity=".12" fill="none">
-  <path d="M0 70H1200M0 140H1200M0 210H1200M0 280H1200"/>
-  <path d="M100 0V320M220 0V320M340 0V320M460 0V320M580 0V320M700 0V320M820 0V320M940 0V320M1060 0V320"/>
-  <path d="M770 320 1050 0M900 320 1180 0" stroke-opacity=".18"/>
+<rect width="1600" height="500" rx="28" fill="url(#bg)"/><rect width="1600" height="500" rx="28" fill="url(#grid)"/>
+<ellipse cx="1270" cy="230" rx="440" ry="330" fill="url(#halo)"/>
+<g fill="none" stroke="#3b82f6" stroke-opacity=".2" stroke-width="2"><path d="M980 500 1330 0M1120 500 1470 0M1260 500 1610 0"/><path d="M0 390H1600"/></g>
+<g opacity=".78" fill="#0b2345" stroke="#2563eb" stroke-opacity=".45">
+ <path d="M1050 390V250h70v140M1135 390V180h92v210M1240 390V110h105v280M1360 390V220h65v170M1440 390V155h90v235"/>
 </g>
-<rect x="70" y="72" width="5" height="176" rx="2.5" fill="url(#glow)"/>
-<text x="105" y="158" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="800" letter-spacing="7">ELBA7AR</text>
-<text x="110" y="204" fill="#93c5fd" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="4">BUILD • CREATE • IMPROVE</text>
-<path d="M110 230H390" stroke="url(#glow)" stroke-width="3" stroke-linecap="round"/>
-<g fill="#60a5fa"><circle cx="1050" cy="88" r="4"/><circle cx="1090" cy="128" r="3"/><circle cx="1010" cy="172" r="5"/><circle cx="1135" cy="220" r="4"/></g>
-<text x="1110" y="282" text-anchor="end" fill="#64748b" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="3">GITHUB PROFILE</text>
+<g fill="#60a5fa" opacity=".7"><path d="M1065 270h9v9h-9zm25 0h9v9h-9zm-25 24h9v9h-9zm85-75h10v10h-10zm25 0h10v10h-10zm-25 28h10v10h-10zm125-95h10v10h-10zm28 0h10v10h-10zm-28 28h10v10h-10zm-28 0h10v10h-10z"/></g>
+<g transform="translate(92 100)" fill="none" stroke="url(#blue)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="m60 20-42 42 42 42M112 20l42 42-42 42M98 4 74 120"/></g>
+<text x="92" y="275" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="104" font-weight="900" letter-spacing="5">ELBA7AR</text>
+<path d="M100 302H785" stroke="url(#blue)" stroke-width="7" stroke-linecap="round"/>
+<text x="100" y="360" fill="#bfdbfe" font-family="Arial,Helvetica,sans-serif" font-size="31" letter-spacing="3">DEVELOPER • PROBLEM SOLVER • LIFELONG LEARNER</text>
+<text x="100" y="424" fill="#60a5fa" font-family="Arial,Helvetica,sans-serif" font-size="22" letter-spacing="5">CODE  /  BUILD  /  INNOVATE</text>
+<g transform="translate(1310 420)" fill="none" stroke="#38bdf8" stroke-width="3"><path d="M0 0h170M0 14h110M0 28h140"/></g>
+<text x="1490" y="465" text-anchor="end" fill="#94a3b8" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="3">GITHUB PROFILE</text>
 </svg>
