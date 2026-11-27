@@ -1,50 +1,57 @@
 <div align="center">
 
-<img src="assets/elba7ar-banner.svg" alt="ELBA7AR — Build, Create, Improve" width="100%"/>
+<img src="assets/elba7ar-banner.svg" alt="ELBA7AR — Developer Profile" width="100%"/>
 
-### Building useful digital products with curiosity and purpose.
+### Building ideas into practical digital experiences.
 
-[![GitHub followers](https://img.shields.io/github/followers/ahmedelbahar127-hue?style=flat-square&logo=github&label=Followers)](https://github.com/ahmedelbahar127-hue)
-[![Profile views](https://komarev.com/ghpvc/?username=ahmedelbahar127-hue&style=flat-square&color=2563eb)](https://github.com/ahmedelbahar127-hue)
+[![GitHub followers](https://img.shields.io/github/followers/ahmedelbahar127-hue?style=for-the-badge&logo=github&label=Followers)](https://github.com/ahmedelbahar127-hue)
+[![Profile views](https://komarev.com/ghpvc/?username=ahmedelbahar127-hue&style=for-the-badge&color=2563eb)](https://github.com/ahmedelbahar127-hue)
 
 </div>
 
 ---
 
-## About
+## 👋 About me
 
-Hey, I'm **Ahmed Elba7ar** — I enjoy turning practical problems into clear, useful digital experiences.
+I'm **Ahmed Elba7ar**, and I enjoy exploring technology and building useful digital experiences.
 
-My interests sit at the intersection of software, AI-powered tools, product thinking, and workflow automation. I like learning by building, testing ideas, and improving them through feedback.
+I'm interested in software development, AI-powered tools, automation, and product thinking. I learn by building, testing ideas, and improving them step by step.
 
-- **Building:** REMS — Real Estate Management System
-- **Exploring:** AI tools, automation, software development, and product design
-- **Mindset:** Practical solutions, continuous learning, and thoughtful execution
-- **Open to:** Collaboration, constructive feedback, and interesting projects
+- 🔭 **Currently building:** [REMS — Real Estate Management System](https://github.com/ahmedelbahar127-hue/REMS-Property-Management)
+- 🌱 **Exploring:** AI tools, automation, and modern software workflows
+- 💡 **Interested in:** Practical problem-solving and thoughtful product design
+- 🤝 **Open to:** Collaboration, feedback, and learning opportunities
 
-## Featured project
+## 🚀 Featured project
 
 <div align="center">
 
-<a href="https://github.com/ahmedelbahar127-hue/gemini-test">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmedelbahar127-hue&repo=gemini-test&theme=tokyonight&hide_border=true" alt="REMS repository card"/>
+<a href="https://github.com/ahmedelbahar127-hue/REMS-Property-Management">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmedelbahar127-hue&repo=REMS-Property-Management&theme=tokyonight&hide_border=true" alt="REMS project card"/>
 </a>
 
 </div>
 
 ### REMS — Real Estate Management System
 
-An Arabic-first property management concept focused on bringing day-to-day operations together:
+An Arabic-first property management project concept designed to organize:
 
-- Properties and units
-- Tenant records and rental contracts
-- Installments, collections, and outstanding balances
-- Expenses and operational reporting
-- Data import, export, and backup workflows
+- Properties, units, and tenant records
+- Rental contracts and payment schedules
+- Collections, outstanding balances, and expenses
+- Operational reporting and data workflows
 
-[**Explore the REMS repository →**](https://github.com/ahmedelbahar127-hue/gemini-test)
+[**Explore REMS →**](https://github.com/ahmedelbahar127-hue/REMS-Property-Management)
 
-## GitHub activity
+## 🧰 Tech interests
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark" alt="Technology interests"/>
+
+</div>
+
+## 📊 GitHub overview
 
 <div align="center">
 
@@ -61,6 +68,6 @@ An Arabic-first property management concept focused on bringing day-to-day opera
 
 **Keep learning. Keep building. Keep improving.**
 
-Made with focus by **ELBA7AR**.
+*Designed with focus by ELBA7AR.*
 
 </div>
